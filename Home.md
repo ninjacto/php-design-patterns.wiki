@@ -1,6 +1,7 @@
 # PHP Design Patterns
 
 1. Creational
+
   1.1. Abstract Factory
   1.2. Builder
   1.3. Factory Method
@@ -10,7 +11,9 @@
   1.7. Simple Factory
   1.8. Singleton
   1.9. Static Factory
+
 2. Structural
+
   2.1. Adapter / Wrapper
   2.2. Bridge
   2.3. Composite
