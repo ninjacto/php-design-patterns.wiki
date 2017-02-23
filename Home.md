@@ -45,20 +45,37 @@
   2.11. Registry
 
 3. Behavioral
+
   3.1. Chain Of Responsibilities
+
   3.2. Command
+
   3.3. Iterator
+
   3.4. Mediator
+
   3.5. Memento
+
   3.6. Null Object
+
   3.7. Observer
+
   3.8. Specification
+
   3.9. State
+
   3.10. Strategy
+
   3.11. Template Method
+
   3.12. Visitor
+
 4. More
+
   4.1. Delegation
+
   4.2. Service Locator
+
   4.3. Repository
+
   4.4. Entity-Attribute-Value (EAV)
