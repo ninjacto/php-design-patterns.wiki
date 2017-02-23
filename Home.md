@@ -3,28 +3,47 @@
 1. Creational
 
   1.1. Abstract Factory
+
   1.2. Builder
+
   1.3. Factory Method
+
   1.4. Multiton
+
   1.5. Pool
+
   1.6. Prototype
+
   1.7. Simple Factory
+
   1.8. Singleton
+
   1.9. Static Factory
 
 2. Structural
 
   2.1. Adapter / Wrapper
+
   2.2. Bridge
+
   2.3. Composite
+
   2.4. Data Mapper
+
   2.5. Decorator
+
   2.6. Dependency Injection
+
   2.7. Facade
+
   2.8. Fluent Interface
+
   2.9. Flyweight
+
   2.10. Proxy
+
   2.11. Registry
+
 3. Behavioral
   3.1. Chain Of Responsibilities
   3.2. Command
